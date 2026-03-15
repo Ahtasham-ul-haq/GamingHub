@@ -1,0 +1,11 @@
+a,Snake,19
+asd,TicTacToe,10
+a,TicTacToe,10
+a,Snake,10
+a,TicTacToe,10
+a,Snake,9
+a,Snake,5
+a,Snake,5
+Draw,TicTacToe,0
+Draw,TicTacToe,0
+Draw,TicTacToe,0
